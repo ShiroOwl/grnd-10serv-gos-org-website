@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Государственные организации - Grand Mobile</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: #333;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* Новые стили для навигации */
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 30px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 20px;
+        }
+
+        .nav-button {
+            background: rgba(255, 255, 255, 0.95);
+            color: #2a5298;
+            text-decoration: none;
+            padding: 10px 20px;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            border: 2px solid transparent;
+        }
+
+        .nav-button:hover {
+            background: white;
+            border-color: #2a5298;
+            transform: translateY(-2px);
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 15px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            color: #2a5298;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            color: #666;
+            font-size: 1.2em;
+        }
+
+        .organizations-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin-bottom: 40px;
+        }
+
+        .org-button {
+            background: rgba(255, 255, 255, 0.95);
+            border: none;
+            border-radius: 12px;
+            padding: 25px;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .org-button:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+            background: white;
+        }
+
+        .org-icon {
+            font-size: 3em;
+            margin-bottom: 15px;
+        }
+
+        .org-name {
+            font-size: 1.4em;
+            font-weight: bold;
+            color: #2a5298;
+            margin-bottom: 10px;
+        }
+
+        .org-description {
+            color: #666;
+            line-height: 1.4;
+        }
+
+        .info-section {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 15px;
+            padding: 30px;
+            margin-top: 30px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+        }
+
+        .info-section h2 {
+            color: #2a5298;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .benefits-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .benefits-list li {
+            padding: 10px 0;
+            border-bottom: 1px solid #eee;
+            color: #555;
+        }
+
+        .benefits-list li:before {
+            content: "✓ ";
+            color: #4CAF50;
+            font-weight: bold;
+            margin-right: 10px;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding: 20px;
+            color: white;
+            opacity: 0.8;
+        }
+
+        /* Адаптивность */
+        @media (max-width: 768px) {
+            .organizations-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            h1 {
+                font-size: 2em;
+            }
+            
+            .navbar {
+                flex-direction: column;
+                gap: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Новая навигационная панель -->
+        <nav class="navbar">
+            <div class="logo">
+                <h2 style="color: white;">Grand Mobile RP</h2>
+            </div>
+            <div class="nav-links">
+                <a href="index.html" class="nav-button">Главная</a>
+                <a href="about.html" class="nav-button">О нас</a>
+            </div>
+        </nav>
+
+        <header>
+            <h1>Государственные организации</h1>
+            <div class="subtitle">Grand Mobile | RP Project</div>
+        </header>
+
+        <div class="organizations-grid">
+            <button class="org-button" onclick="showOrgInfo('government')">
+                <div class="org-icon">🏛️</div>
+                <div class="org-name">Правительство</div>
+                <div class="org-description">Координирующий центр государственной системы</div>
+            </button>
+
+            <button class="org-button" onclick="showOrgInfo('fsb')">
+                <div class="org-icon">🕵️</div>
+                <div class="org-name">ФСБ</div>
+                <div class="org-description">Служба безопасности и расследований</div>
+            </button>
+
+            <button class="org-button" onclick="showOrgInfo('police')">
+                <div class="org-icon">🚔</div>
+                <div class="org-name">Полиция</div>
+                <div class="org-description">Стражи правопорядка городов Арзамас и Южный</div>
+            </button>
+
+            <button class="org-button" onclick="showOrgInfo('military')">
+                <div class="org-icon">🎖️</div>
+                <div class="org-name">Воинская часть</div>
+                <div class="org-description">Защитники области и учебный центр</div>
+            </button>
+
+            <button class="org-button" onclick="showOrgInfo('healthcare')">
+                <div class="org-icon">🏥</div>
+                <div class="org-name">Минздрав</div>
+                <div class="org-description">Хранители здоровья граждан и госслужащих</div>
+            </button>
+
+            <button class="org-button" onclick="showOrgInfo('media')">
+                <div class="org-icon">📰</div>
+                <div class="org-name">СМИ</div>
+                <div class="org-description">Информационный партнер и связующее звено</div>
+            </button>
+        </div>
+
+        <div class="info-section">
+            <h2>Почему этот сайт важен для новых игроков?</h2>
+            <ul class="benefits-list">
+                <li>Помогает быстро ориентироваться в государственных структурах</li>
+                <li>Позволяет осознанно выбрать интересующий путь развития</li>
+                <li>Снижает количество нарушений среди новых сотрудников</li>
+                <li>Упрощает процесс адаптации в ролевом проекте</li>
+                <li>Дает четкое понимание функций и обязанностей каждой организации</li>
+                <li>Повышает общее качество ролевой игры на сервере</li>
+            </ul>
+        </div>
+
+        <footer>
+            <p>Grand Mobile RP Project © 2024. Все права защищены.</p>
+        </footer>
+    </div>
+
+    <script>
+        function showOrgInfo(orgType) {
+            const orgInfo = {
+                government: {
+                    title: "Правительство",
+                    info: "Функции:\n• Создание законов и правовых актов\n• Контроль за законностью действий организаций\n• Снабжение силовых структур материалами\n• Выдача лицензий на оружие\n• Рассмотрение ходатайств об УДО\n\nПравительство - мозг организаций, который координирует их действия."
+                },
+                fsb: {
+                    title: "Федеральная служба безопасности (ФСБ)",
+                    info: "Функции:\n• Слежка за другими учреждениями\n• Выявление нарушений законов и прав человека\n• Контроль за оборотом наркотиков\n• Предотвращение терактов и захватов заложников\n• Расследование уголовных дел\n\nФСБ - главный контролирующий орган государства."
+                },
+                police: {
+                    title: "Полиция",
+                    info: "Отделы: г. Арзамас и г. Южный\n\nФункции:\n• Помощь гражданам в конфликтных ситуациях\n• Контроль за соблюдением законов\n• Патрулирование области (ДПС/ППС)\n• Задержание опасных преступников\n• Предотвращение ограблений магазинов (ОМОН/Росгвардия)\n\nПолиция - настоящие стражи правопорядка."
+                },
+                military: {
+                    title: "Воинская часть",
+                    info: "Функции:\n• Базовая подготовка новобранцев\n• Обучение обращению с оружием\n• Патриотическое воспитание\n• Защита области от угроз\n\nИдеальный старт для карьеры в силовых структурах. Генералы и Полковники научат солдата держать оружие и уважать Родину."
+                },
+                healthcare: {
+                    title: "Больницы / Минздрав",
+                    info: "Отделы: г. Арзамас и г. Южный\n\nФункции:\n• Проведение сложных операций\n• Выдача медицинских карт гражданам\n• Лечение и медицинская помощь\n• Искоренение наркозависимости\n• Обязательная проверка здоровья госслужащих\n\nХранители здоровья и его защитники."
+                },
+                media: {
+                    title: "Средства массовой информации (СМИ)",
+                    info: "Функции:\n• Редактирование и публикация объявлений граждан\n• Проведение эфиров, конкурсов и викторин\n• Обеспечение быстрой и достоверной информацией\n• Информирование о погоде и ЧП\n\nСМИ не относятся к госорганизациям, но являются важным информационным партнером."
+                }
+            };
+
+            const org = orgInfo[orgType];
+            if (org) {
+                alert(`${org.title}\n\n${org.info}`);
+            }
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>О нас - Grand Mobile</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: #333;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 30px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 20px;
+        }
+
+        .nav-button {
+            background: rgba(255, 255, 255, 0.95);
+            color: #2a5298;
+            text-decoration: none;
+            padding: 10px 20px;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            border: 2px solid transparent;
+        }
+
+        .nav-button:hover {
+            background: white;
+            border-color: #2a5298;
+            transform: translateY(-2px);
+        }
+
+        .about-content {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 15px;
+            padding: 40px;
+            margin-top: 20px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+        }
+
+        .about-content h1 {
+            color: #2a5298;
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 2.5em;
+        }
+
+        .about-section {
+            margin-bottom: 30px;
+        }
+
+        .about-section h2 {
+            color: #2a5298;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #2a5298;
+            padding-bottom: 5px;
+        }
+
+        .about-section p {
+            line-height: 1.6;
+            margin-bottom: 15px;
+            color: #555;
+        }
+
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .team-member {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .team-icon {
+            font-size: 3em;
+            margin-bottom: 15px;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding: 20px;
+            color: white;
+            opacity: 0.8;
+        }
+
+        @media (max-width: 768px) {
+            .navbar {
+                flex-direction: column;
+                gap: 15px;
+            }
+            
+            .about-content {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <nav class="navbar">
+            <div class="logo">
+                <h2 style="color: white;">Grand Mobile RP</h2>
+            </div>
+            <div class="nav-links">
+                <a href="index.html" class="nav-button">Главная</a>
+                <a href="about.html" class="nav-button">О нас</a>
+            </div>
+        </nav>
+
+        <div class="about-content">
+            <h1>О нашем проекте</h1>
+            
+            <div class="about-section">
+                <h2>Наша миссия</h2>
+                <p>Мы создали этот информационный портал чтобы помочь новым и опытным игрокам Grand Mobile лучше ориентироваться в сложной системе государственных организаций проекта.</p>
+                <p>Наша цель - сделать ролевую игру более осознанной, интересной и доступной для всех участников.</p>
+            </div>
+
+            <div class="about-section">
+                <h2>Что мы предлагаем</h2>
+                <p>• Полную информацию о всех государственных организациях</p>
+                <p>• Четкое описание функций и обязанностей</p>
+                <p>• Советы по выбору карьерного пути</p>
+                <p>• Актуальные правила и требования</p>
+                <p>• Помощь в адаптации для новых игроков</p>
+            </div>
+
+            <div class="about-section">
+                <h2>Наша команда</h2>
+                <div class="team-grid">
+                    <div class="team-member">
+                        <div class="team-icon">👨‍💼</div>
+                        <h3>Администрация</h3>
+                        <p>Руководство проектом</p>
+                    </div>
+                    <div class="team-member">
+                        <div class="team-icon">👨‍💻</div>
+                        <h3>Разработчики</h3>
+                        <p>Техническая реализация</p>
+                    </div>
+                    <div class="team-member">
+                        <div class="team-icon">📝</div>
+                        <h3>Редакторы</h3>
+                        <p>Наполнение контентом</p>
+                    </div>
+                    <div class="team-member">
+                        <div class="team-icon">🛡️</div>
+                        <h3>Модераторы</h3>
+                        <p>Поддержка сообщества</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="about-section">
+                <h2>Контакты</h2>
+                <p>По всем вопросам сотрудничества и предложениям вы можете обращаться к нам через официальные каналы проекта Grand Mobile.</p>
+                <p>Мы всегда открыты для обратной связи и готовы улучшать наш ресурс для вашего комфорта!</p>
+                <p>Дискорд разработчика: @shiro_owl</p>
+            </div>
+        </div>
+
+        <footer>
+            <p>Grand Mobile RP Project © 2024. Все права защищены.</p>
+        </footer>
+    </div>
+</body>
+</html>
